@@ -38,6 +38,8 @@ Changes which could be disruptive (ie. API breaks), or which carry a higher risk
 are good candidates for review.
 If in doubt, ask.
 
+TODO: Is this too vague?  Are there specific cases which either should or shouldn't trigger a review?
+
 ## Reviewer policy
 
 TODO: I'd like to come up with a scheme for indicating who's comments are being waited on.
